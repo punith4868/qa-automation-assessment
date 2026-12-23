@@ -18,13 +18,13 @@ class PimPage:
         self.driver = driver
         self.wait = WebDriverWait(driver, 20)
 
-    def create_employee(self):
+    def create_employee(self, employee_data):
         self.wait.until(EC.element_to_be_clickable(self.PIM_MENU)).click()
         self.wait.until(EC.element_to_be_clickable(self.ADD_EMPLOYEE)).click()
         employee_name=f"Automation{uuid.uuid4().hex[:6]}"
         self.wait.until(EC.visibility_of_element_located(self.FIRST_NAME)).send_keys(employee_name)
-        self.driver.find_element(*self.MIDDLE_NAME).send_keys("test")
-        self.driver.find_element(*self.LAST_NAME).send_keys("employee")
+        self.driver.find_element(*self.MIDDLE_NAME).send_keys(employee_data["middle_name"])
+        self.driver.find_element(*self.LAST_NAME).send_keys(employee_data["last_name"])
         self.wait.until(EC.invisibility_of_element_located(self.FORM_LOADER))
         self.wait.until(EC.element_to_be_clickable(self.SAVE_BUTTON)).click()
         # self.wait.until(EC.element_to_be_clickable(self.SAVE_BUTTON)).click()

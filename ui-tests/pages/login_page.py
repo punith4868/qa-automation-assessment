@@ -3,6 +3,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 import os
 from dotenv import load_dotenv
+from ui_config import BASE_URL
 
 load_dotenv()
 
@@ -16,7 +17,11 @@ class LoginPage:
         self.driver=driver
         self.wait=WebDriverWait(driver,20)
 
+    def open_login_page(self):
+        self.driver.get(f"{BASE_URL}/web/index.php/auth/login")
+
     def login_with_saved_credentials(self):
+        self.open_login_page()
         username = os.getenv("ORANGEHRM_USERNAME")
         password = os.getenv("ORANGEHRM_PASSWORD")
 

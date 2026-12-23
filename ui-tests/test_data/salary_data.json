@@ -1,0 +1,35 @@
+{
+    "employee": {
+        "middle_name": "Test",
+        "last_name": "Emp"
+    },
+    "salary": {
+        "component": "Basic salary",
+        "pay_grade": "Grade 2",
+        "pay_frequency": "Monthly",
+        "currency": "United States Dollar",
+        "minimum_amount": 40000,
+        "maximum_amount": 50000
+    },
+    "amount_scenarios": [
+        {
+            "amount": 39999,
+            "expected_valid": false
+        },
+        {
+            "amount": 40000,
+            "expected_valid": true
+        },
+        {
+            "amount": 50000,
+            "expected_valid": true
+        },
+        {
+            "amount": 50001,
+            "expected_valid": false
+        }
+    ],
+    "validation": {
+        "expected_error": "Should be within Min/Max values"
+    }
+}
