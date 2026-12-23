@@ -105,7 +105,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/punith4868/qa-automation-assessment.git
-cd qa-assessment
+cd qa-automation-assessment
 ```
 
 Create a virtual environment:
