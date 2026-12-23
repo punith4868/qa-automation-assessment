@@ -104,7 +104,7 @@ pytest api-tests/ -v
 Clone the repository:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/punith4868/qa-automation-assessment.git
 cd qa-assessment
 ```
 
