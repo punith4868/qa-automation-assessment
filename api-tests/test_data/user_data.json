@@ -1,0 +1,6 @@
+{
+    "create_user": {
+        "name": "Test User",
+        "job": "QA Engineer"
+    }
+}
